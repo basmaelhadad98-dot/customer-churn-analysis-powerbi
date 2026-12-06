@@ -1,4 +1,4 @@
-# 📊 Customer Churn Analysis Dashboard
+# 📊 Customer Churn Analysis Dashboard.
 
 ## 📌 Executive Summary & Project Overview
 This project delivers a comprehensive **Customer Churn Analysis Dashboard** built in Power BI to investigate the key drivers behind customer attrition, quantify the resulting financial loss, and provide actionable business recommendations to enhance customer retention. 
